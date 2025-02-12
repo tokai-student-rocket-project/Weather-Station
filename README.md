@@ -1,1 +1,19 @@
-# 気象観測装置
+# 気象観測装置データ集
+
+Onset社製，U30-NRCシリーズのデータロガーを使用し気象データの取得を行っています．
+
+[HOBOware ソフトウェア](https://www.onsetcomp.com/products/software/hoboware) にてデータを閲覧することができます．
+
+## フォルダ構成
+
+### [FY2022_3](https://github.com/tokai-student-rocket-project/Weather-Station/tree/main/FY2022_3/H-57)
+2023年3月4日（2022年度）に打上実験を行った際の気象データです．
+
+### [FY2023_3](https://github.com/tokai-student-rocket-project/Weather-Station/tree/main/FY2023_8/H-58)
+2023年8月20日（2023年度）に打上実験へと挑戦した際の気象データです．
+
+### [FY2023_3](https://github.com/tokai-student-rocket-project/Weather-Station/tree/main/FY2023_3/H-59)
+2024年3月6日（2023年度）に打上実験を行った際の気象データです．
+
+
+
