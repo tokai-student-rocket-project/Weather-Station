@@ -15,5 +15,7 @@ Onset社製，U30-NRCシリーズのデータロガーを使用し気象デー�
 ### [FY2023_3](https://github.com/tokai-student-rocket-project/Weather-Station/tree/main/FY2023_3/H-59)
 2024年3月6日（2023年度）に打上実験を行った際の気象データです．
 
+### [FY2025_3](https://github.com/tokai-student-rocket-project/Weather-Station/tree/main/FY2025_3/H-60)
+2025年3月8日（2024年度）に打上実験を行った際の気象データです．
 
 
